@@ -1,0 +1,32 @@
+{
+  "dataset": "datasets/eval_skill_extraction.json",
+  "num_samples": 12,
+  "bert_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "bert_loaded": true,
+  "similarity_threshold": 0.65,
+  "keyword_baseline": {
+    "micro_precision": 0.9767,
+    "micro_recall": 0.7241,
+    "micro_f1": 0.8317,
+    "macro_precision": 0.9792,
+    "macro_recall": 0.7264,
+    "macro_f1": 0.8259,
+    "tp": 42,
+    "fp": 1,
+    "fn": 16,
+    "avg_latency_ms": 2.92
+  },
+  "bert_semantic": {
+    "micro_precision": 0.8525,
+    "micro_recall": 0.8966,
+    "micro_f1": 0.8739,
+    "macro_precision": 0.869,
+    "macro_recall": 0.8903,
+    "macro_f1": 0.8724,
+    "tp": 52,
+    "fp": 9,
+    "fn": 6,
+    "avg_latency_ms": 165.02
+  },
+  "f1_gain": 0.0422
+}

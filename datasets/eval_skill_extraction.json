@@ -1,0 +1,74 @@
+[
+  {
+    "id": "eval_01",
+    "title": "AI Systems Engineer",
+    "text": "Seeking an engineer experienced in semantic document retrieval over dense vector indices, foundation models, orchestrated container clusters, and building RESTful Python microservices with FastAPI.",
+    "expected_skills": ["RAG", "Large Language Models", "Kubernetes", "REST APIs", "Python", "FastAPI"]
+  },
+  {
+    "id": "eval_02",
+    "title": "Cloud DevOps Engineer",
+    "text": "Manage cloud infrastructure as code on Amazon Web Services using Terraform, automate continuous integration deployment workflows, package services in containers, and harden IAM permissions.",
+    "expected_skills": ["Terraform", "AWS", "CI/CD", "Docker", "Cloud Security"]
+  },
+  {
+    "id": "eval_03",
+    "title": "NLP Research Engineer",
+    "text": "Fine-tune transformer encoder models for entity extraction and recurrent sequence modeling using PyTorch and Scikit-learn.",
+    "expected_skills": ["BERT", "Natural Language Processing", "LSTM", "PyTorch", "Scikit-learn"]
+  },
+  {
+    "id": "eval_04",
+    "title": "Data Platform Engineer",
+    "text": "Design scalable batch data ingestion workflows, process distributed dataframes in Spark, stream real-time events via Kafka, and query relational databases.",
+    "expected_skills": ["ETL & Data Pipelines", "Apache Spark", "Apache Kafka", "SQL"]
+  },
+  {
+    "id": "eval_05",
+    "title": "Full-Stack Product Engineer",
+    "text": "Build responsive web interfaces in React and utility-first CSS backed by Node.js web services, document stores in MongoDB, and token-based authentication.",
+    "expected_skills": ["React", "Tailwind CSS", "Node.js", "REST APIs", "MongoDB", "Cryptography"]
+  },
+  {
+    "id": "eval_06",
+    "title": "Security Operations Analyst",
+    "text": "Monitor enterprise security logs in Splunk SIEM, conduct web application vulnerability testing, manage zero trust firewall rules, and coordinate incident response.",
+    "expected_skills": ["SIEM", "Penetration Testing", "Network Security"]
+  },
+  {
+    "id": "eval_07",
+    "title": "MLOps Platform Lead",
+    "text": "Productionize deep learning models with experiment tracking pipelines, deploy inference workloads on Azure Kubernetes, and write shell scripts on Linux servers.",
+    "expected_skills": ["MLOps", "Microsoft Azure", "Kubernetes", "Linux"]
+  },
+  {
+    "id": "eval_08",
+    "title": "Computer Vision & Data Scientist",
+    "text": "Develop visual object recognition pipelines using OpenCV and TensorFlow, analyze experiments with statistical hypothesis testing, and build BI dashboards in Tableau.",
+    "expected_skills": ["Computer Vision", "TensorFlow", "Statistics & A/B Testing", "Tableau"]
+  },
+  {
+    "id": "eval_09",
+    "title": "Backend Distributed Systems Engineer",
+    "text": "Architect fault-tolerant distributed backends in Golang and Rust, implement GraphQL APIs, and collaborate using Git and Scrum.",
+    "expected_skills": ["System Design", "Go", "Rust", "REST APIs", "Git", "Agile & Scrum"]
+  },
+  {
+    "id": "eval_10",
+    "title": "Generative AI Agent Developer",
+    "text": "Build autonomous multi-step agents with LangGraph, optimize prompt pipelines over vector stores, and evaluate tabular datasets with Pandas and NumPy.",
+    "expected_skills": ["LangChain", "RAG", "Large Language Models", "Pandas", "NumPy"]
+  },
+  {
+    "id": "eval_11",
+    "title": "Platform Reliability Engineer",
+    "text": "Automate multi-cloud provisioning across Google Cloud and AWS, containerize Python workloads, and enforce DevSecOps policies.",
+    "expected_skills": ["Google Cloud Platform", "AWS", "Docker", "Python", "Cloud Security"]
+  },
+  {
+    "id": "eval_12",
+    "title": "Enterprise Backend Developer",
+    "text": "Develop REST services in Java and Spring Boot backed by PostgreSQL, write TypeScript frontend clients, and maintain CI/CD pipelines.",
+    "expected_skills": ["Java", "REST APIs", "SQL", "TypeScript", "CI/CD"]
+  }
+]

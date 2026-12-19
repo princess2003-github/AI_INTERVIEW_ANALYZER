@@ -1,0 +1,27 @@
+{
+  "evaluation_mode": "semantic_fallback (all-MiniLM-L6-v2)",
+  "consistency_check": {
+    "strong_answer_scores": [
+      81.13,
+      81.13,
+      81.13
+    ],
+    "strong_std_dev": 0.0,
+    "partial_answer_scores": [
+      18.16,
+      18.16,
+      18.16
+    ],
+    "weak_answer_scores": [
+      14.52,
+      14.52,
+      14.52
+    ],
+    "monotonic_ordering_preserved": true
+  },
+  "latency_ms": {
+    "cold_start_first_eval_ms": 15506.6,
+    "steady_state_mean_eval_ms": 233.75,
+    "steady_state_max_eval_ms": 270.64
+  }
+}
